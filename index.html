@@ -426,6 +426,31 @@
   .info-list a{ text-decoration:none; color:var(--paper); }
   .info-list a:hover{ color:var(--ember); }
 
+  /* ---------- PARTNER PHOTOGRAPHER ---------- */
+  .partner{ padding-bottom:0; }
+  .partner-box{
+    display:grid;
+    grid-template-columns:1.3fr 1fr;
+    gap:clamp(1.5rem,4vw,3rem);
+    align-items:center;
+    padding:clamp(1.8rem,4vw,3rem);
+    border:1px solid var(--line);
+    border-left:3px solid var(--ember);
+    background:var(--ink-raised);
+  }
+  .partner h2{
+    font-size:clamp(1.6rem,1.4vw + 1.2rem,2.3rem);
+    margin-top:0.4rem;
+    line-height:1.1;
+  }
+  .partner .sub{
+    font-style:italic;
+    color:var(--paper-dim);
+    max-width:50ch;
+    margin:1rem 0 0;
+  }
+  .partner-cta{ justify-self:end; }
+
   footer{
     border-top:1px solid var(--line-soft);
     padding:1.6rem clamp(1.25rem,4vw,3rem) 2.2rem;
@@ -441,6 +466,8 @@
 
   @media (max-width:720px){
     .contact-grid{ grid-template-columns:1fr; }
+    .partner-box{ grid-template-columns:1fr; }
+    .partner-cta{ justify-self:start; }
     .nav-links{ gap:0.9rem; font-size:0.7rem; }
   }
 </style>
@@ -458,7 +485,7 @@
 <main class="wrap">
   <section class="hero">
     <div class="hero-head">
-      <p class="eyebrow">Видео продукция · София, Костинброд</p>
+      <p class="eyebrow">Видео продукция · София, България</p>
       <h1>Всяка история<br>заслужава <em>свой кадър</em></h1>
       <p class="sub">Режисура, операторска работа и монтаж — от идея до финален краш, разказани с внимание към всеки план.</p>
       <div class="hero-ctas">
@@ -484,7 +511,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <p class="eyebrow">Филмография</p>
+          <p class="eyebrow">Видеография</p>
           <h2>Избрани кадри</h2>
         </div>
         <p class="note">Шест истории, заснети между 2024 и 2026 година — от музикално видео до кръщене.</p>
@@ -565,6 +592,17 @@
         </a>
 
       </div>
+    </div>
+  </section>
+
+  <section class="partner" id="fotograf">
+    <div class="partner-box">
+      <div>
+        <p class="eyebrow">Препоръчан партньор · Фотография</p>
+        <h2>Търсиш и фотограф?</h2>
+        <p class="sub">За снимки на твоето събитие препоръчвам Даниел Петков. Работим заедно, така че видеото и снимките са в един стил, а ти имаш една грижа по-малко.</p>
+      </div>
+      <a class="btn btn-solid partner-cta" href="https://danielpetkovphotography.bg/" target="_blank" rel="noopener">Виж портфолиото →</a>
     </div>
   </section>
 
